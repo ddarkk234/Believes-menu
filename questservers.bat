@@ -1,0 +1,1 @@
+frida -l frida-il2cpp-bridge.js -l believe_menu.ts -l m4literallymadethisinaminute.ts "AnimalCompany.exe"
